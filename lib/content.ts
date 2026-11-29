@@ -490,7 +490,7 @@ export const projects: Project[] = [
     video: {
       src: "/projects/videos/quickbill",
       poster: "/projects/videos/quickbill-poster.webp",
-      chapters: [{ t: 0, label: "Dashboard" }, { t: 3.5, label: "Invoices" }, { t: 6.7, label: "Invoice" }, { t: 9.7, label: "PDF preview" }, { t: 12.9, label: "Templates" }],
+      chapters: [{ t: 0, label: "Dashboard" }, { t: 1, label: "Invoices" }, { t: 3.2, label: "Invoice" }, { t: 6.2, label: "PDF preview" }, { t: 9.4, label: "Templates" }],
     },
     gallery: [
       { src: "/projects/screens/quickbill-home.webp", width: 1144, height: 2392, alt: "Dashboard with outstanding, received and overdue totals" },
