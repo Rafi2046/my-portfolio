@@ -280,11 +280,11 @@ export default function QuickBillPrivacyPage() {
           <Panel tone="light" labelledBy="policy-title" className="px-5 pb-10 pt-24 sm:px-10 sm:pb-14 sm:pt-28">
             <div className="flex items-center justify-between gap-4">
               <Link
-                href="/"
+                href="/work/quickbill"
                 transitionTypes={["nav-back"]}
                 className="focus-ring inline-flex items-center gap-2 rounded-full border border-line-strong px-4 py-2 text-sm transition hover:bg-ink hover:text-panel"
               >
-                <span aria-hidden>←</span> Home
+                <span aria-hidden>←</span> QuickBill
               </Link>
               <p className="inline-flex items-center gap-2 rounded-full border border-line px-3.5 py-1.5 text-xs font-medium">
                 <span aria-hidden className="h-2 w-2 rounded-full bg-live" />

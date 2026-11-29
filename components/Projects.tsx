@@ -114,9 +114,9 @@ export function Projects() {
   return (
     <Panel id="projects" tone="light" labelledBy="work-heading" className="mt-3">
       <WorkGlobe>
-        <SectionTitle id="work-heading" title="Selected work" counter="03" kicker="Eight apps · one web platform" />
+        <SectionTitle id="work-heading" title="Selected work" counter="03" kicker="Nine apps · one web platform" />
         <p className="mt-6 max-w-3xl text-2xl font-medium leading-snug sm:mt-8 sm:text-3xl md:max-w-[46%]">
-          Eight apps across Quran, finance, fuel, health, on-device AI and community. Five are live on the stores and used every day.
+          Nine apps across Quran, finance, fuel, health, on-device AI, community and invoicing. Five are live on the stores and used every day.
         </p>
       </WorkGlobe>
 

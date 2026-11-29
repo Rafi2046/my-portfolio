@@ -456,6 +456,55 @@ export const projects: Project[] = [
     terms: "/docyra/terms",
   },
   {
+    id: "quickbill",
+    title: "QuickBill",
+    tagline: "Offline invoice & receipt maker",
+    summary: "Invoices, estimates and receipts in under a minute, shared as PDF on WhatsApp — offline, in Bangla too.",
+    description:
+      "An invoice and receipt maker for freelancers, small shops and Facebook sellers. Create an invoice in under a minute, record payments, and send a clean PDF on WhatsApp or email — offline, with no account, in English and Bangla.",
+    highlights: [
+      "Money stored as integer poisha with half-up rounding at fixed steps: line discounts, invoice discount, inclusive or exclusive tax, shipping",
+      "Bangla PDFs that render correctly: HTML templates printed by Android's WebView through my own Kotlin bridge, because Dart PDF libraries break conjuncts",
+      "Payments and partial payments, receipts, overdue status, estimates, shopping lists and a one-file backup to restore on a new phone",
+      "Free with AdMob and a Pro subscription on Google Play Billing; Firebase analytics that never see names or amounts",
+    ],
+    story: {
+      problem:
+        "Small sellers in Bangladesh send prices and bills as WhatsApp text or handwritten slips. Invoice apps want an account, upload your data, and garble Bangla on the PDF.",
+      approach:
+        "Everything stays on the phone in a Drift database, with a tested calculator that never uses floating point for money. PDFs are HTML templates printed by the Android WebView, so Bangla shapes properly, with Bangla digits throughout when the app is in Bangla.",
+      results: [
+        "Invoice to PDF in under a minute",
+        "Works offline, no account",
+        "English and Bangla, with Bangla digits",
+      ],
+    },
+    tags: ["Flutter", "Riverpod", "Drift", "Kotlin"],
+    ownership: "personal",
+    role: "Personal project · built end to end",
+    status: "building",
+    tint: "#0a2c22",
+    icon: "/projects/quickbill-icon.png",
+    cover: "/projects/cover-quickbill.jpg",
+    stage: "fan",
+    video: {
+      src: "/projects/videos/quickbill",
+      poster: "/projects/videos/quickbill-poster.webp",
+      chapters: [{ t: 0, label: "Dashboard" }, { t: 3.5, label: "Invoices" }, { t: 6.7, label: "Invoice" }, { t: 9.7, label: "PDF preview" }, { t: 12.9, label: "Templates" }],
+    },
+    gallery: [
+      { src: "/projects/screens/quickbill-home.webp", width: 1144, height: 2392, alt: "Dashboard with outstanding, received and overdue totals" },
+      { src: "/projects/screens/quickbill-invoices.webp", width: 1144, height: 2392, alt: "Invoices with paid, partially paid, sent and draft status" },
+      { src: "/projects/screens/quickbill-detail.webp", width: 1144, height: 2392, alt: "Invoice with items, totals and balance due" },
+      { src: "/projects/screens/quickbill-pdf.webp", width: 1144, height: 2392, alt: "PDF preview with a paid stamp, ready to send" },
+      { src: "/projects/screens/quickbill-customize.webp", width: 1144, height: 2392, alt: "Choosing a PDF template" },
+      { src: "/projects/screens/quickbill-editor.webp", width: 1144, height: 2392, alt: "Invoice editor with template, color and items" },
+    ],
+    platforms: "Android",
+    privacy: "/quickbill/privacy",
+    terms: "/quickbill/terms",
+  },
+  {
     id: "ayurvision",
     title: "AyurVision",
     tagline: "AI herb identifier · BSc thesis",
